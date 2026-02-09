@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zeng Zheqi — Final-Year Computer Engineering Student @ NUS. Open to full-time opportunities." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Zeng Zheqi — Computer Engineering @ NUS</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◼</text></svg>" />
+</head>
+<body>
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- =========================================
+       NAVIGATION
+       ========================================= -->
+  <nav class="nav" id="nav">
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#experience" class="nav__link">Experience</a></li>
+      <li><a href="#projects" class="nav__link">Projects</a></li>
+      <li><a href="#skills" class="nav__link">Skills</a></li>
+      <li><a href="#education" class="nav__link">Education</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- =========================================
+       HERO
+       ========================================= -->
+  <section class="hero" id="hero">
+    <div class="dot-grid"></div>
+
+    <div class="reveal">
+      <span class="label hero__eyebrow">Computer Engineering · NUS '26</span>
+    </div>
+
+    <h1 class="hero__title reveal reveal--delay-1">
+      Zeng<br/>Zheqi<em>.</em>
+    </h1>
+
+    <p class="hero__subtitle reveal reveal--delay-2">
+      Interested in Systems Software & Robotics<br/>
+      Building scalable systems, autonomous robots, and full-stack applications.
+    </p>
+
+    <div class="hero__cta reveal reveal--delay-3">
+      <a href="#experience" class="hero__btn hero__btn--primary">My Experience & Projects</a>
+      <a href="#contact" class="hero__btn hero__btn--outline">Get in Touch</a>
+    </div>
+
+    <div class="hero__meta reveal reveal--delay-4">
+      <div class="hero__meta-item">
+        <span class="label">Availability</span>
+        <span class="hero__meta-value">May 2026</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="label">University</span>
+        <span class="hero__meta-value">National University of Singapore</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="label">GPA</span>
+        <span class="hero__meta-value">4.2 / 5.0</span>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <span class="label">Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       ABOUT
+       ========================================= -->
+  <section class="section" id="about">
+    <div class="section__header reveal">
+      <h2 class="section__title">About</h2>
+      <span class="section__count label--number">01</span>
+    </div>
+    <div class="about-grid reveal">
+      <div class="about-photo">
+        <img src="assets/images/profile-photo.jpg" alt="Zeng Zheqi" class="about-photo__img" />
+      </div>
+      <div class="about-content">
+        <span class="label label--accent">Profile</span>
+        <h3 class="bento__card-title">Building at the intersection of hardware and software</h3>
+        <p class="bento__card-desc">
+          I'm a final-year Computer Engineering student at the National University of Singapore,
+          graduating May 2026. I am eager to learn new things and solve complex problems with innovative solutions. 
+          I am actively seeking full-time roles in software engineering,
+          infrastructure, and systems — where I can apply my skills across embedded systems,
+          robotics, full-stack development, and AI to build reliable and scalable platforms.
+        </p>
+        <div class="bento__card-footer">
+          <span class="tag">Software Engineering</span>
+          <span class="tag">Embedded Systems</span>
+          <span class="tag">Full Stack</span>
+          <span class="tag">AI / ML</span>
+          <span class="tag">Robotics</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       EXPERIENCE
+       ========================================= -->
+  <section class="section" id="experience">
+    <div class="section__header reveal">
+      <h2 class="section__title">Experience</h2>
+      <span class="section__count label--number">02</span>
+    </div>
+
+    <div class="timeline stagger">
+
+      <!-- Continental -->
+      <div class="timeline__item">
+        <div class="timeline__left">
+          <span class="timeline__company">Continental Automotive</span>
+          <span class="timeline__role">Robot Navigation Software Engineer Intern</span>
+          <span class="timeline__date">May — Oct 2024</span>
+        </div>
+        <div class="timeline__right">
+          <ul class="timeline__bullets">
+            <li class="timeline__bullet">Automated integration tests using Python and shell scripts, streamlining development and testing processes within the ROS2 environment.</li>
+            <li class="timeline__bullet">Designed and executed automated benchmarking experiments to evaluate and fine-tune trajectory planner configurations, analysing telemetry data to optimize navigation smoothness and reliability.</li>
+            <li class="timeline__bullet">Rectified over 100 C++ code vulnerabilities in memory management, exception handling, and type safety, significantly enhancing system reliability for the autonomous mobile robot.</li>
+            <li class="timeline__bullet">Collaborated between cybersecurity and engineering teams to align on software quality standards by presenting static code analysis findings and engineering constraints.</li>
+          </ul>
+          <div class="timeline__tags">
+            <span class="tag">ROS2</span>
+            <span class="tag">C++</span>
+            <span class="tag">Python</span>
+            <span class="tag">Podman</span>
+            <span class="tag">Gazebo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LTA -->
+      <div class="timeline__item">
+        <div class="timeline__left">
+          <span class="timeline__company">Land Transport Authority</span>
+          <span class="timeline__role">Asset Management (Data & Analytics) Intern</span>
+          <span class="timeline__date">May — Jul 2025</span>
+        </div>
+        <div class="timeline__right">
+          <ul class="timeline__bullets">
+            <li class="timeline__bullet">Optimized Tableau dashboards for faster performance by analyzing data relationships, simplifying calculations, and reorganizing filters, improving accessibility for stakeholders.</li>
+            <li class="timeline__bullet">Built data pipelines using Python to clean, transform, and align maintenance records across multiple railway systems, improving data quality and consistency.</li>
+            <li class="timeline__bullet">Developed and maintained automation tools using Python Windows API to streamline reporting workflows and reduce manual effort across the analytics team.</li>
+            <li class="timeline__bullet">Liaised across teams to understand domain-specific requirements and communicated findings through regular meetings and presentations to stakeholders.</li>
+          </ul>
+          <div class="timeline__tags">
+            <span class="tag">Python</span>
+            <span class="tag">Tableau</span>
+            <span class="tag">Data Pipelines</span>
+            <span class="tag">Automation</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       PROJECTS
+       ========================================= -->
+  <section class="section" id="projects">
+    <div class="section__header reveal">
+      <h2 class="section__title">Projects</h2>
+      <span class="section__count label--number">03</span>
+    </div>
+
+    <div class="bento stagger">
+
+      <!-- VerdeX -->
+      <div class="bento__card bento__card--half bento__card--tall bento__card--featured">
+        <div>
+          <div class="bento__card-top">
+            <span class="label label--accent">Web3 / Fintech</span>
+            <span class="label--number">2026</span>
+          </div>
+          <h3 class="bento__card-title">VerdeX</h3>
+          <p class="bento__card-desc">
+            Architected a decentralized Real-World Asset marketplace for carbon credits on the XRP ledger within a 48-hour hackathon. Secured 1st Prize in the BGA Track at the NUS Fintech Summit 2026.
+          </p>
+          <p class="bento__card-desc" style="margin-top: var(--s-3);">
+            Built the Issuer Portal and Marketplace using Next.js and TypeScript. Implemented trust-minimized Atomic Swap logic using Crypto-Conditional Escrows for secure, non-custodial exchange.
+          </p>
+        </div>
+        <div class="bento__card-footer">
+          <span class="tag">Next.js</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">XRPL</span>
+          <span class="tag">Web3</span>
+        </div>
+      </div>
+
+      <!-- AR Laser Tag -->
+      <div class="bento__card bento__card--half bento__card--tall">
+        <div>
+          <div class="bento__card-top">
+            <span class="label label--accent">AR / Capstone</span>
+            <span class="label--number">2025</span>
+          </div>
+          <h3 class="bento__card-title">AR Laser Tag</h3>
+          <p class="bento__card-desc">
+            Capstone project — developed an immersive augmented reality multiplayer game on Android using Unity (C#) and Vuforia Engine, with complex laser shooting physics, particle effects, and accurate hit detection.
+          </p>
+          <p class="bento__card-desc" style="margin-top: var(--s-3);">
+            Integrated real-time player statistics using MQTT-based networking, ensuring low-latency synchronization of health, shields, and damage states across multiple devices.
+          </p>
+        </div>
+        <div class="bento__card-footer">
+          <span class="tag">Unity</span>
+          <span class="tag">Vuforia</span>
+          <span class="tag">C#</span>
+          <span class="tag">MQTT</span>
+        </div>
+      </div>
+
+      <!-- RTOS Robotic Car -->
+      <div class="bento__card bento__card--third">
+        <div>
+          <div class="bento__card-top">
+            <span class="label label--accent">Embedded</span>
+            <span class="label--number">2024</span>
+          </div>
+          <h3 class="bento__card-title">RTOS Robotic Car</h3>
+          <p class="bento__card-desc">
+            Engineered the hardware interface between the NXP KL25Z, ESP32, and motor drivers. Programmed synchronized music playback using real-time task scheduling and bare-metal C++.
+          </p>
+        </div>
+        <div class="bento__card-footer">
+          <span class="tag">RTOS</span>
+          <span class="tag">C++</span>
+          <span class="tag">ESP32</span>
+          <span class="tag">Bare-Metal</span>
+        </div>
+      </div>
+
+      <!-- DinEz -->
+      <div class="bento__card bento__card--third">
+        <div>
+          <div class="bento__card-top">
+            <span class="label label--accent">Software Eng</span>
+            <span class="label--number">2024</span>
+          </div>
+          <h3 class="bento__card-title">DinEz</h3>
+          <p class="bento__card-desc">
+            Restaurant management CLI with command parser using regular expressions, sales statistics for orders, revenue, and bestsellers. Managed releases and milestone planning.
+          </p>
+        </div>
+        <div class="bento__card-footer">
+          <span class="tag">Java</span>
+          <span class="tag">Regex</span>
+          <span class="tag">CLI</span>
+        </div>
+      </div>
+
+      <!-- Paws of Fury -->
+      <div class="bento__card bento__card--third">
+        <div>
+          <div class="bento__card-top">
+            <span class="label label--accent">Game Dev</span>
+            <span class="label--number">2023</span>
+          </div>
+          <h3 class="bento__card-title">Paws of Fury</h3>
+          <p class="bento__card-desc">
+            Fast-paced multiplayer combat game built with Unity and C#, featuring modular player controllers, hierarchical state machines, and responsive GUI systems.
+          </p>
+        </div>
+        <div class="bento__card-footer">
+          <span class="tag">Unity</span>
+          <span class="tag">C#</span>
+          <span class="tag">Multiplayer</span>
+        </div>
+      </div>
+
+      <!-- Alex to the Rescue -->
+      <div class="bento__card bento__card--full">
+        <div>
+          <div class="bento__card-top">
+            <span class="label label--accent">Robotics</span>
+            <span class="label--number">2023</span>
+          </div>
+          <h3 class="bento__card-title">Alex to the Rescue</h3>
+          <p class="bento__card-desc">
+            Led a team to engineer a tele-operated search-and-rescue robot integrating Raspberry Pi 4 and Arduino Uno with 2D LiDAR SLAM for real-time mapping. Architected a distributed control system with fault-tolerant UART communication featuring CRC and multi-threaded teleoperation.
+          </p>
+        </div>
+        <div class="bento__card-footer">
+          <span class="tag">ROS</span>
+          <span class="tag">Raspberry Pi</span>
+          <span class="tag">Arduino</span>
+          <span class="tag">LiDAR</span>
+          <span class="tag">SLAM</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       SKILLS
+       ========================================= -->
+  <section class="section" id="skills">
+    <div class="section__header reveal">
+      <h2 class="section__title">Technical Skills</h2>
+      <span class="section__count label--number">04</span>
+    </div>
+
+    <div class="bento">
+
+      <!-- Languages -->
+      <div class="bento__card bento__card--full reveal">
+        <div>
+          <span class="label label--accent">Languages</span>
+          <div class="skills-grid" style="margin-top: var(--s-6);">
+            <div class="skill-item">C</div>
+            <div class="skill-item">C++</div>
+            <div class="skill-item">Python</div>
+            <div class="skill-item">Java</div>
+            <div class="skill-item">SQL</div>
+            <div class="skill-item">C#</div>
+            <div class="skill-item">Go</div>
+            <div class="skill-item">Rust</div>
+            <div class="skill-item">JavaScript</div>
+            <div class="skill-item">HTML</div>
+            <div class="skill-item">CSS</div>
+            <div class="skill-item">Verilog</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frameworks -->
+      <div class="bento__card bento__card--half reveal reveal--delay-1">
+        <div>
+          <span class="label label--accent">Frameworks & Libraries</span>
+          <div class="skills-grid" style="margin-top: var(--s-6);">
+            <div class="skill-item">ROS2</div>
+            <div class="skill-item">TensorFlow</div>
+            <div class="skill-item">Keras</div>
+            <div class="skill-item">Next.js</div>
+            <div class="skill-item">React</div>
+            <div class="skill-item">Node.js</div>
+            <div class="skill-item">Express.js</div>
+            <div class="skill-item">Unity</div>
+            <div class="skill-item">Vuforia</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="bento__card bento__card--half reveal reveal--delay-2">
+        <div>
+          <span class="label label--accent">Tools & Platforms</span>
+          <div class="skills-grid" style="margin-top: var(--s-6);">
+            <div class="skill-item">Git / GitHub</div>
+            <div class="skill-item">Linux</div>
+            <div class="skill-item">Docker</div>
+            <div class="skill-item">Podman</div>
+            <div class="skill-item">Jira</div>
+            <div class="skill-item">Confluence</div>
+            <div class="skill-item">Visual Studio</div>
+            <div class="skill-item">VS Code</div>
+            <div class="skill-item">IntelliJ</div>
+            <div class="skill-item">Tableau</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       EDUCATION
+       ========================================= -->
+  <section class="section" id="education">
+    <div class="section__header reveal">
+      <h2 class="section__title">Education</h2>
+      <span class="section__count label--number">05</span>
+    </div>
+
+    <div class="edu-grid stagger">
+
+      <div class="edu-card">
+        <div>
+          <span class="label" style="margin-bottom: var(--s-3); display: inline-block;">Aug 2022 — May 2026 (Expected)</span>
+          <h3 class="edu-card__school">National University of Singapore</h3>
+          <p class="edu-card__degree">B.Eng in Computer Engineering (Honours)</p>
+          <p class="edu-card__details">
+            Core CS · Data Structures & Algorithms, Software Engineering, Computer Networks, Concurrent & Parallel Programming.<br/>
+            AI/ML · Machine Learning, Neural Networks,  Big Data Systems.<br/>
+            Hardware · Real-time Operating Systems, Computer Organization, Digital Design, Signals and Systems.<br/>
+            Methodologies · Design Thinking, Systems Thinking and Dynamics, Project Management.
+          </p>
+        </div>
+        <div>
+          <div class="edu-card__gpa">4.2 / 5.0 GPA</div>
+        </div>
+      </div>
+
+      <div class="edu-card">
+        <div>
+          <span class="label" style="margin-bottom: var(--s-3); display: inline-block;">Sept — Dec 2025</span>
+          <h3 class="edu-card__school">University of Washington</h3>
+          <p class="edu-card__degree">Student Exchange Program · Dean's List</p>
+          <p class="edu-card__details">
+            Database Systems, Web Programming, Artificial Intelligence, Algorithms and Computational Complexity.
+          </p>
+        </div>
+        <div>
+          <div class="edu-card__gpa">3.7 / 4.0 GPA</div>
+        </div>
+      </div>
+
+      <div class="edu-card">
+        <div>
+          <span class="label" style="margin-bottom: var(--s-3); display: inline-block;">Jan 2020 — Dec 2021</span>
+          <h3 class="edu-card__school">Anderson Serangoon Junior College</h3>
+          <p class="edu-card__degree">GCE A-Level · Singapore-PRC SM1 Scholarship</p>
+          <p class="edu-card__details">
+            H2 Mathematics, H2 Physics, H2 Chemistry, H2 Economics.<br/>
+            Distinctions in H2 Chemistry, H2 Economics, and H1 General Paper.
+          </p>
+        </div>
+        <div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       LEADERSHIP
+       ========================================= -->
+  <section class="section" id="leadership">
+    <div class="section__header reveal">
+      <h2 class="section__title">Co-Curricular Activities</h2>
+      <span class="section__count label--number">06</span>
+    </div>
+
+    <div class="edu-grid stagger">
+      <div class="edu-card">
+        <div>
+          <span class="label" style="margin-bottom: var(--s-3); display: inline-block;">Jan — Dec 2021</span>
+          <h3 class="edu-card__school">Anderson Serangoon Junior College</h3>
+          <p class="edu-card__degree">President — Harmonica Ensemble</p>
+          <p class="edu-card__details">
+            Directed organizational activities including exco meetings, student orientations, and concert coordination. Earned the Outstanding Contribution Award for leadership excellence.
+          </p>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       CONTACT / FOOTER
+       ========================================= -->
+  <footer class="footer" id="contact">
+    <div class="reveal">
+      <!-- <span class="label" style="margin-bottom: var(--s-6); display: inline-block;">07 — Contact</span> -->
+      <h2 class="footer__title">Let's build<br/>something together<em>.</em></h2>
+      <p class="footer__subtitle">
+        <p class="footer__subtitle">
+          Aspiring software engineer with cross-domain knowledge and skills.<br/>
+          Always open to learn new tech, from ROS2 nodes to DeFi protocols.
+        </p>
+      </p>
+    </div>
+    <div class="footer__links reveal reveal--delay-1">
+      <a href="mailto:zheqi.zeng@u.nus.edu" class="footer__link">Email</a>
+      <a href="https://github.com/adamzzq" target="_blank" rel="noopener noreferrer" class="footer__link">GitHub</a>
+      <a href="https://www.linkedin.com/in/zheqi-zeng/" target="_blank" rel="noopener noreferrer" class="footer__link">LinkedIn</a>
+      <a href="assets/resume2026.pdf" class="footer__link" target="_blank">Resume</a>
+    </div>
+    <div class="footer__bottom reveal reveal--delay-2">
+      <span class="footer__copy">© 2026 Zeng Zheqi</span>
+      <!-- <span class="footer__copy">Designed & built with precision.</span> -->
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
