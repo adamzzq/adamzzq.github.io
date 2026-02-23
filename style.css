@@ -581,6 +581,69 @@ a {
   margin-bottom: var(--s-6);
 }
 
+.bento__card-top-right {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+}
+
+.bento__card-links {
+  display: flex;
+  gap: var(--s-2);
+  align-items: center;
+}
+
+.bento__card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--r-sm);
+  color: var(--c-text-tertiary);
+  transition: color var(--duration-fast) var(--ease-out),
+              background var(--duration-fast) var(--ease-out);
+  text-decoration: none;
+  position: relative;
+  z-index: 1;
+}
+
+.bento__card-icon:hover {
+  color: var(--c-accent-soft);
+  background: var(--c-accent-dim);
+}
+
+.bento__card-icon svg {
+  flex-shrink: 0;
+}
+
+/* Project title as hyperlink */
+.bento__card-title-link {
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.bento__card-title-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 1.5px;
+  background: var(--c-accent-soft);
+  transition: width var(--duration-normal) var(--ease-out);
+}
+
+.bento__card-title-link:hover {
+  color: var(--c-accent-soft);
+}
+
+.bento__card-title-link:hover::after {
+  width: 100%;
+}
+
 .bento__card-title {
   font-family: var(--font-body);
   font-size: var(--fs-h3);
